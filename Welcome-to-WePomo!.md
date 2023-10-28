@@ -53,7 +53,7 @@ The team at WePomo is composed of 8 students who attend the University of Califo
 <tr><td>
 <h3>Iain Ro</h3>
 <img src="https://github.com/brilam8/cse110-w21-group20/blob/media-assets/admin/assets/iain-profile.jpg" align="right" width="300">
-<p>My name is Iain Ro, I am currently a 2nd year at UCSD, studying Computer Science. I enjoy learning about different programming languages and developing skills within different contexts. I am focusing on Software Engineering, as it allows me to express my creativity, while continually improving upon different projects with others.</p>
+<p>Hi, I'm Iain Ro. I am currently a 2nd year at UCSD, studying Computer Science. I enjoy learning about different programming languages and developing skills within different contexts. I am focusing on Software Engineering, as it allows me to express my creativity, while continually improving upon different projects with others.</p>
 <a href="https://ibro912.github.io/"><b>Personal site</b></a>
 </td></tr>
 <tr><td>
